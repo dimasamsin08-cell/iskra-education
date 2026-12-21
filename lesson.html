@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Микроурок по UX/UI: цель пользователя, ясное главное действие, примеры интерфейсов и самостоятельная проверка." name="description">
+        <meta content="урок UX/UI, удобство интерфейса, практика, ИСКРА, онлайн-обучение, микрообучение" name="keywords">
+        <meta content="#24245b" name="theme-color">
+        <title>
+            Урок 3 — Что делает интерфейс удобным? | ИСКРА
+        </title>
+        <link href="Images/favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js">
+        </script>
+    </head>
+    <body>
+        <!-- Шапка сайта и основная навигация -->
+        <a class="skip-link" href="#main">
+            Перейти к содержанию
+        </a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img alt="" height="36" src="Images/favicon.svg" width="36">
+                    ИСКРА
+                </a>
+                <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
+                    Меню
+                </button>
+                <nav aria-label="Главная навигация" id="main-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button primary header-action" href="course.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </header>
+        <!-- Основное содержание страницы -->
+        <main class="container main-content" id="main">
+            <!-- Учебная навигация и прогресс -->
+            <nav aria-label="Хлебные крошки" class="breadcrumbs">
+                <a href="catalog.html">
+                    Каталог
+                </a>
+                /
+                <a href="course.html">
+                    Основы UX/UI
+                </a>
+                /
+                <span aria-current="page">
+                    Урок 3
+                </span>
+            </nav>
+            <div class="lesson-top">
+                <a class="button secondary" href="course.html">
+                    ← К курсу
+                </a>
+                <p class="meta">
+                    Основы UX/UI / Урок 03
+                </p>
+                <span class="timer">
+                    12 мин
+                </span>
+            </div>
+            <section aria-labelledby="progress-title" class="card progress-card">
+                <div class="section-heading">
+                    <h2 id="progress-title">
+                        Твой прогресс в уроке
+                    </h2>
+                    <span id="lesson-count">
+                        3 из 8 шагов
+                    </span>
+                </div>
+                <progress aria-labelledby="progress-title" id="lesson-progress" max="8" value="3">
+                    3 из 8
+                </progress>
+            </section>
+            <div class="content-layout lesson-layout">
+                <article class="stack lesson-content">
+                    <header>
+                        <p class="eyebrow">
+                            Микроурок · 12 минут
+                        </p>
+                        <h1>
+                            Что делает интерфейс удобным?
+                        </h1>
+                        <p class="lead">
+                            Хороший интерфейс помогает человеку выполнить задачу без лишних усилий. Он говорит на понятном языке, показывает следующий шаг и не заставляет угадывать.
+                        </p>
+                    </header>
+                    <section class="card">
+                        <h2>
+                            Цель урока
+                        </h2>
+                        <p>
+                            После урока ты сможешь выделять главное действие на экране и объяснять, почему оно должно быть заметным.
+                        </p>
+                        <h3>
+                            Три принципа
+                        </h3>
+                        <ol>
+                            <li>
+                                Начинай с задачи пользователя.
+                            </li>
+                            <li>
+                                Выделяй самое важное действие.
+                            </li>
+                            <li>
+                                Используй понятные подписи и предсказуемую навигацию.
+                            </li>
+                        </ol>
+                    </section>
+                    <figure class="figure">
+                        <img alt="Сравнение двух интерфейсов: безликая кнопка ОК и заметная кнопка Начать урок" height="240" src="Images/ux-example.svg" width="720">
+                        <figcaption>
+                            Пример: конкретная подпись кнопки объясняет, что произойдёт после нажатия.
+                        </figcaption>
+                    </figure>
+                    <aside class="insight">
+                        <p class="eyebrow">
+                            ✦ Запомни
+                        </p>
+                        <h2>
+                            Сначала задача, потом красота.
+                        </h2>
+                        <p>
+                            Дизайн начинается с понимания того, чего хочет достичь человек.
+                        </p>
+                    </aside>
+                    <section aria-labelledby="mini-title" class="card">
+                        <h2 id="mini-title">
+                            Мини-проверка
+                        </h2>
+                        <form id="mini-quiz">
+                            <fieldset>
+                                <legend>
+                                    Какой принцип важнее всего при проектировании первого экрана?
+                                </legend>
+                                <label class="choice">
+                                    <input name="answer" required="" type="radio" value="animation">
+                                    Добавить больше анимации
+                                </label>
+                                <label class="choice">
+                                    <input name="answer" type="radio" value="action">
+                                    Показать главное действие
+                                </label>
+                                <label class="choice">
+                                    <input name="answer" type="radio" value="colors">
+                                    Использовать все цвета бренда
+                                </label>
+                            </fieldset>
+                            <button class="button primary" type="submit">
+                                Проверить ответ →
+                            </button>
+                            <p class="status" id="mini-result" role="status">
+                            </p>
+                        </form>
+                    </section>
+                    <!-- Коммуникация: форма вопроса и локальное сохранение черновика -->
+                    <section class="card" id="question">
+                        <h2>
+                            Вопрос по уроку
+                        </h2>
+                        <p>
+                            Сформулируй, что осталось непонятным. В учебной версии сообщение сохраняется как черновик в браузере.
+                        </p>
+                        <form id="question-form">
+                            <div class="field">
+                                <label for="question-topic">
+                                    Тема вопроса
+                                </label>
+                                <input id="question-topic" maxlength="100" name="topic" placeholder="Например, визуальная иерархия" required="">
+                            </div>
+                            <div class="field">
+                                <label for="question-text">
+                                    Твой вопрос (не менее 20 символов)
+                                </label>
+                                <textarea id="question-text" maxlength="2000" minlength="20" name="question" required="" rows="4"></textarea>
+                            </div>
+                            <button class="button secondary" type="submit">
+                                Сохранить вопрос
+                            </button>
+                            <p class="status" id="question-status" role="status">
+                            </p>
+                        </form>
+                    </section>
+                    <nav aria-label="Переходы по уроку" class="lesson-actions">
+                        <a class="button secondary" href="course.html">
+                            ← Назад
+                        </a>
+                        <a class="button primary" href="practice.html">
+                            Следующий шаг →
+                        </a>
+                    </nav>
+                </article>
+                <!-- Боковая панель: на мобильном экране перестраивается в отдельный блок -->
+                <aside class="sidebar lesson-sidebar">
+                    <h2>
+                        В этом уроке
+                    </h2>
+                    <ol class="lesson-list">
+                        <li>
+                            Знакомство
+                        </li>
+                        <li>
+                            Пользователь
+                        </li>
+                        <li class="current">
+                            Принципы UI
+                        </li>
+                        <li>
+                            Мини-тест
+                        </li>
+                    </ol>
+                    <p class="hint">
+                        Подсказка: спроси себя, какое действие должен выполнить человек на этом экране.
+                    </p>
+                    <a href="#question">
+                        Задать вопрос →
+                    </a>
+                </aside>
+            </div>
+        </main>
+        <!-- Подвал сайта и карта доступных страниц -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="logo footer-logo" href="index.html">
+                        <img alt="" height="36" src="Images/favicon.svg" width="36">
+                        ИСКРА
+                    </a>
+                    <p>
+                        Учись ярко. Действуй смело.
+                    </p>
+                    <small>
+                        Учебный проект, 2026
+                    </small>
+                </div>
+                <nav aria-label="Карта сайта">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="course.html">
+                                Курс UX/UI
+                            </a>
+                        </li>
+                        <li>
+                            <a href="lesson.html">
+                                Урок
+                            </a>
+                        </li>
+                        <li>
+                            <a href="practice.html">
+                                Практика
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div>
+                    <p>
+                        <strong>
+                            Сообщество и поддержка
+                        </strong>
+                    </p>
+                    <p class="footer-note">
+                        Раздел в разработке. Вопрос по уроку можно оставить на
+                        <a href="lesson.html#question">
+                            странице урока
+                        </a>
+                        .
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

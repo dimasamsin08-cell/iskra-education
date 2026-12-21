@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Каталог микроуроков ИСКРА: дизайн интерфейсов, веб-разработка, английский для карьеры." name="description">
+        <meta content="каталог, поиск курсов, обучение дизайну, ИСКРА, онлайн-обучение, микрообучение" name="keywords">
+        <meta content="#24245b" name="theme-color">
+        <title>
+            Каталог курсов | ИСКРА
+        </title>
+        <link href="Images/favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js">
+        </script>
+    </head>
+    <body>
+        <!-- Шапка сайта и основная навигация -->
+        <a class="skip-link" href="#main">
+            Перейти к содержанию
+        </a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img alt="" height="36" src="Images/favicon.svg" width="36">
+                    ИСКРА
+                </a>
+                <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
+                    Меню
+                </button>
+                <nav aria-label="Главная навигация" id="main-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a aria-current="page" href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button primary header-action" href="course.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </header>
+        <!-- Основное содержание страницы -->
+        <main class="container main-content" id="main">
+            <!-- Хлебные крошки и фильтры -->
+            <nav aria-label="Хлебные крошки" class="breadcrumbs">
+                <a href="index.html">
+                    Главная
+                </a>
+                <span aria-hidden="true">
+                    /
+                </span>
+                <span aria-current="page">
+                    Каталог
+                </span>
+            </nav>
+            <section class="page-intro">
+                <p class="eyebrow">
+                    Обучение в твоём ритме
+                </p>
+                <h1>
+                    Каталог курсов
+                </h1>
+                <p class="lead">
+                    Выбирай тему, уровень и формат. Начни с одного маленького шага.
+                </p>
+            </section>
+            <section aria-labelledby="filter-title" class="section">
+                <h2 id="filter-title">
+                    Найди подходящий курс
+                </h2>
+                <form class="card filters" id="catalog-form" role="search">
+                    <div class="field">
+                        <label for="search">
+                            Поиск по названию
+                        </label>
+                        <input id="search" name="search" placeholder="Например, UX/UI" type="search">
+                    </div>
+                    <div class="field">
+                        <label for="category">
+                            Направление
+                        </label>
+                        <select id="category" name="category">
+                            <option value="all">
+                                Все направления
+                            </option>
+                            <option value="design">
+                                Дизайн
+                            </option>
+                            <option value="code">
+                                Разработка
+                            </option>
+                            <option value="english">
+                                Языки
+                            </option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="level">
+                            Уровень
+                        </label>
+                        <select id="level" name="level">
+                            <option value="all">
+                                Любой уровень
+                            </option>
+                            <option value="beginner">
+                                Начальный
+                            </option>
+                            <option value="intermediate">
+                                Продолжающий
+                            </option>
+                        </select>
+                    </div>
+                    <button class="button primary" type="submit">
+                        Найти
+                    </button>
+                    <button class="button secondary" type="reset">
+                        Сбросить
+                    </button>
+                </form>
+                <p class="meta" id="search-status" role="status">
+                    Показаны все направления.
+                </p>
+                <h2>
+                    Доступные направления
+                </h2>
+                <div class="course-grid" id="course-grid">
+                    <article class="card course-card" data-category="design" data-level="beginner" data-title="Основы UX/UI дизайн интерфейсов">
+                        <img alt="Стилизованная обложка курса дизайна интерфейсов" class="course-cover" height="160" src="Images/design.svg" width="480">
+                        <p class="eyebrow">
+                            Дизайн
+                        </p>
+                        <h3>
+                            Основы UX/UI
+                        </h3>
+                        <p>
+                            Научись создавать понятные и удобные цифровые продукты.
+                        </p>
+                        <p class="meta">
+                            6 уроков · 2 часа · Начальный уровень
+                        </p>
+                        <a class="button secondary" href="course.html">
+                            Открыть курс →
+                        </a>
+                    </article>
+                    <article class="card course-card" data-category="code" data-level="beginner" data-title="Код с нуля веб-разработка HTML CSS">
+                        <img alt="Стилизованные скобки программного кода" class="course-cover" height="160" src="Images/code.svg" width="480">
+                        <p class="eyebrow">
+                            Разработка
+                        </p>
+                        <h3>
+                            Код с нуля
+                        </h3>
+                        <p>
+                            Познакомься с HTML и собери свою первую веб-страницу.
+                        </p>
+                        <p class="meta">
+                            8 уроков · 3 часа · Начальный уровень
+                        </p>
+                        <span class="tag">
+                            Скоро на платформе
+                        </span>
+                    </article>
+                    <article class="card course-card" data-category="english" data-level="intermediate" data-title="Английский для карьеры язык">
+                        <img alt="Буквы латинского алфавита на обложке курса" class="course-cover" height="160" src="Images/english.svg" width="480">
+                        <p class="eyebrow">
+                            Языки
+                        </p>
+                        <h3>
+                            Английский для карьеры
+                        </h3>
+                        <p>
+                            Освой полезные выражения для работы и общения.
+                        </p>
+                        <p class="meta">
+                            10 уроков · 4 часа · Продолжающий уровень
+                        </p>
+                        <span class="tag">
+                            Скоро на платформе
+                        </span>
+                    </article>
+                </div>
+                <p class="card" hidden="" id="empty-catalog">
+                    Курсы не найдены. Измени запрос или сбрось фильтры.
+                </p>
+            </section>
+            <aside class="callout">
+                <div>
+                    <h2>
+                        Не знаешь, с чего начать?
+                    </h2>
+                    <p>
+                        «Основы UX/UI» подходят для первого знакомства с цифровым дизайном.
+                    </p>
+                </div>
+                <a class="button primary" href="course.html">
+                    Посмотреть программу
+                </a>
+            </aside>
+        </main>
+        <!-- Подвал сайта и карта доступных страниц -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="logo footer-logo" href="index.html">
+                        <img alt="" height="36" src="Images/favicon.svg" width="36">
+                        ИСКРА
+                    </a>
+                    <p>
+                        Учись ярко. Действуй смело.
+                    </p>
+                    <small>
+                        Учебный проект, 2026
+                    </small>
+                </div>
+                <nav aria-label="Карта сайта">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="course.html">
+                                Курс UX/UI
+                            </a>
+                        </li>
+                        <li>
+                            <a href="lesson.html">
+                                Урок
+                            </a>
+                        </li>
+                        <li>
+                            <a href="practice.html">
+                                Практика
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div>
+                    <p>
+                        <strong>
+                            Сообщество и поддержка
+                        </strong>
+                    </p>
+                    <p class="footer-note">
+                        Раздел в разработке. Вопрос по уроку можно оставить на
+                        <a href="lesson.html#question">
+                            странице урока
+                        </a>
+                        .
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

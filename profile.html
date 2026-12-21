@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Личный кабинет ИСКРА: продолжение обучения, локальный прогресс, результаты тестов и учебный план." name="description">
+        <meta content="личный кабинет, прогресс обучения, мои курсы, ИСКРА, онлайн-обучение, микрообучение" name="keywords">
+        <meta content="#24245b" name="theme-color">
+        <title>
+            Личный кабинет | ИСКРА
+        </title>
+        <link href="Images/favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js">
+        </script>
+    </head>
+    <body>
+        <!-- Шапка сайта и основная навигация -->
+        <a class="skip-link" href="#main">
+            Перейти к содержанию
+        </a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img alt="" height="36" src="Images/favicon.svg" width="36">
+                    ИСКРА
+                </a>
+                <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
+                    Меню
+                </button>
+                <nav aria-label="Главная навигация" id="main-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a aria-current="page" href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button primary header-action" href="course.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </header>
+        <!-- Основное содержание страницы -->
+        <main class="container main-content" id="main">
+            <!-- Личный кабинет: сохранённый локальный прогресс -->
+            <nav aria-label="Хлебные крошки" class="breadcrumbs">
+                <a href="index.html">
+                    Главная
+                </a>
+                /
+                <span aria-current="page">
+                    Мои курсы
+                </span>
+            </nav>
+            <section class="page-intro">
+                <p class="eyebrow">
+                    Твой учебный маршрут
+                </p>
+                <h1>
+                    Мои курсы
+                </h1>
+                <p class="lead">
+                    Продолжай с того места, где остановился, и отслеживай результат.
+                </p>
+                <p class="meta">
+                    Демонстрационный кабинет: без регистрации, данные хранятся в браузере.
+                </p>
+            </section>
+            <div class="content-layout">
+                <div class="stack">
+                    <section class="card">
+                        <h2>
+                            Продолжить обучение
+                        </h2>
+                        <article class="profile-course">
+                            <img alt="Обложка курса Основы UX/UI" height="160" src="Images/design.svg" width="480">
+                            <div>
+                                <h3>
+                                    Основы UX/UI
+                                </h3>
+                                <p id="profile-progress-text">
+                                    Урок 3 — в процессе
+                                </p>
+                                <progress aria-label="Прогресс урока" id="profile-progress" max="8" value="3">
+                                    3 из 8
+                                </progress>
+                                <p class="meta" id="profile-score">
+                                    Тест ещё не пройден.
+                                </p>
+                                <a class="button primary" href="lesson.html">
+                                    Продолжить →
+                                </a>
+                            </div>
+                        </article>
+                    </section>
+                    <section class="card">
+                        <h2>
+                            Учебный план
+                        </h2>
+                        <div class="table-scroll">
+                            <table>
+                                <caption>
+                                    Рекомендуемые следующие шаги
+                                </caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">
+                                            Этап
+                                        </th>
+                                        <th scope="col">
+                                            Время
+                                        </th>
+                                        <th scope="col">
+                                            Действие
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">
+                                            Микроурок
+                                        </th>
+                                        <td>
+                                            12 мин
+                                        </td>
+                                        <td>
+                                            <a href="lesson.html">
+                                                Открыть
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">
+                                            Мини-тест
+                                        </th>
+                                        <td>
+                                            5 мин
+                                        </td>
+                                        <td>
+                                            <a href="practice.html">
+                                                Пройти
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">
+                                            Мини-кейс
+                                        </th>
+                                        <td>
+                                            10 мин
+                                        </td>
+                                        <td>
+                                            <a href="practice.html#case-form">
+                                                Выполнить
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                    <section class="card">
+                        <h2>
+                            Мои заметки
+                        </h2>
+                        <form id="notes-form">
+                            <div class="field">
+                                <label for="notes">
+                                    Что хочу запомнить
+                                </label>
+                                <textarea id="notes" maxlength="4000" name="notes" rows="5"></textarea>
+                            </div>
+                            <button class="button secondary" type="submit">
+                                Сохранить заметку
+                            </button>
+                            <p class="status" id="notes-status" role="status">
+                            </p>
+                        </form>
+                    </section>
+                </div>
+                <aside class="sidebar card">
+                    <h2>
+                        Мой ритм
+                    </h2>
+                    <p>
+                        Небольшие регулярные занятия эффективнее редких длинных подходов.
+                    </p>
+                    <a class="button secondary" href="catalog.html">
+                        Выбрать курс
+                    </a>
+                    <details>
+                        <summary>
+                            Сертификаты
+                        </summary>
+                        <p>
+                            В текущей учебной версии сертификаты не выдаются.
+                        </p>
+                    </details>
+                </aside>
+            </div>
+        </main>
+        <!-- Подвал сайта и карта доступных страниц -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="logo footer-logo" href="index.html">
+                        <img alt="" height="36" src="Images/favicon.svg" width="36">
+                        ИСКРА
+                    </a>
+                    <p>
+                        Учись ярко. Действуй смело.
+                    </p>
+                    <small>
+                        Учебный проект, 2026
+                    </small>
+                </div>
+                <nav aria-label="Карта сайта">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="course.html">
+                                Курс UX/UI
+                            </a>
+                        </li>
+                        <li>
+                            <a href="lesson.html">
+                                Урок
+                            </a>
+                        </li>
+                        <li>
+                            <a href="practice.html">
+                                Практика
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div>
+                    <p>
+                        <strong>
+                            Сообщество и поддержка
+                        </strong>
+                    </p>
+                    <p class="footer-note">
+                        Раздел в разработке. Вопрос по уроку можно оставить на
+                        <a href="lesson.html#question">
+                            странице урока
+                        </a>
+                        .
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

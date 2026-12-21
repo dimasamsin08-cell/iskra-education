@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Проверь знания UX/UI: три вопроса с объяснениями и практический мини-кейс." name="description">
+        <meta content="тест UX/UI, практика, проверка знаний, ИСКРА, онлайн-обучение, микрообучение" name="keywords">
+        <meta content="#24245b" name="theme-color">
+        <title>
+            Практика и тестирование | ИСКРА
+        </title>
+        <link href="Images/favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js">
+        </script>
+    </head>
+    <body>
+        <!-- Шапка сайта и основная навигация -->
+        <a class="skip-link" href="#main">
+            Перейти к содержанию
+        </a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img alt="" height="36" src="Images/favicon.svg" width="36">
+                    ИСКРА
+                </a>
+                <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
+                    Меню
+                </button>
+                <nav aria-label="Главная навигация" id="main-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button primary header-action" href="course.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </header>
+        <!-- Основное содержание страницы -->
+        <main class="container main-content" id="main">
+            <!-- Практическое задание и проверка знаний -->
+            <nav aria-label="Хлебные крошки" class="breadcrumbs">
+                <a href="course.html">
+                    Основы UX/UI
+                </a>
+                /
+                <a href="lesson.html">
+                    Урок 3
+                </a>
+                /
+                <span aria-current="page">
+                    Практика
+                </span>
+            </nav>
+            <section class="page-intro">
+                <p class="eyebrow">
+                    Проверка понимания · 3 вопроса
+                </p>
+                <h1>
+                    Проверь себя
+                </h1>
+                <p class="lead">
+                    Закрепи принципы удобного интерфейса. После проверки получишь объяснение каждого ответа.
+                </p>
+            </section>
+            <div class="content-layout">
+                <div class="stack">
+                    <section class="card">
+                        <h2>
+                            Тест
+                        </h2>
+                        <form id="practice-form">
+                            <fieldset>
+                                <legend>
+                                    1. С чего начинается проектирование интерфейса?
+                                </legend>
+                                <label class="choice">
+                                    <input name="q1" required="" type="radio" value="a">
+                                    С выбора декоративных эффектов
+                                </label>
+                                <label class="choice">
+                                    <input name="q1" type="radio" value="b">
+                                    С понимания задачи пользователя
+                                </label>
+                                <label class="choice">
+                                    <input name="q1" type="radio" value="c">
+                                    С выбора случайного шаблона
+                                </label>
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    2. Какая подпись кнопки наиболее понятна?
+                                </legend>
+                                <label class="choice">
+                                    <input name="q2" required="" type="radio" value="a">
+                                    Начать урок
+                                </label>
+                                <label class="choice">
+                                    <input name="q2" type="radio" value="b">
+                                    ОК
+                                </label>
+                                <label class="choice">
+                                    <input name="q2" type="radio" value="c">
+                                    Действие
+                                </label>
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    3. Как помочь пользователю следить за прогрессом?
+                                </legend>
+                                <label class="choice">
+                                    <input name="q3" required="" type="radio" value="a">
+                                    Скрыть количество этапов
+                                </label>
+                                <label class="choice">
+                                    <input name="q3" type="radio" value="b">
+                                    Менять только цвет без подписи
+                                </label>
+                                <label class="choice">
+                                    <input name="q3" type="radio" value="c">
+                                    Показать шкалу и число выполненных шагов
+                                </label>
+                            </fieldset>
+                            <button class="button primary" type="submit">
+                                Проверить результаты
+                            </button>
+                            <button class="button secondary" type="reset">
+                                Повторить
+                            </button>
+                            <p class="status" id="practice-result" role="status">
+                            </p>
+                            <ol class="explanations" hidden="" id="explanations">
+                            </ol>
+                        </form>
+                    </section>
+                    <section class="card">
+                        <h2>
+                            Мини-кейс
+                        </h2>
+                        <p>
+                            Представь экран регистрации на образовательный курс. Предложи название главной кнопки и объясни, почему оно помогает пользователю.
+                        </p>
+                        <form id="case-form">
+                            <div class="field">
+                                <label for="case-answer">
+                                    Твоё решение
+                                </label>
+                                <textarea id="case-answer" maxlength="2000" name="solution" required="" rows="4"></textarea>
+                            </div>
+                            <button class="button secondary" type="submit">
+                                Сохранить решение
+                            </button>
+                            <p class="status" id="case-status" role="status">
+                            </p>
+                        </form>
+                        <details>
+                            <summary>
+                                Критерии самопроверки
+                            </summary>
+                            <ul>
+                                <li>
+                                    Подпись описывает действие, например «Записаться на курс».
+                                </li>
+                                <li>
+                                    Кнопка выделена среди второстепенных элементов.
+                                </li>
+                                <li>
+                                    Решение связано с целью пользователя.
+                                </li>
+                            </ul>
+                        </details>
+                    </section>
+                    <nav aria-label="Переходы после практики" class="lesson-actions">
+                        <a class="button secondary" href="lesson.html">
+                            ← Повторить урок
+                        </a>
+                        <a class="button primary" href="profile.html">
+                            Мой прогресс →
+                        </a>
+                    </nav>
+                </div>
+                <aside class="sidebar card">
+                    <h2>
+                        Как оценить себя
+                    </h2>
+                    <p>
+                        3 из 3 — материал освоен. При ошибках вернись к примеру из урока и повтори тест.
+                    </p>
+                    <p class="meta">
+                        Результаты сохраняются на этом устройстве. Тест не ограничен по времени.
+                    </p>
+                    <a href="lesson.html">
+                        Перечитать теорию
+                    </a>
+                </aside>
+            </div>
+        </main>
+        <!-- Подвал сайта и карта доступных страниц -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="logo footer-logo" href="index.html">
+                        <img alt="" height="36" src="Images/favicon.svg" width="36">
+                        ИСКРА
+                    </a>
+                    <p>
+                        Учись ярко. Действуй смело.
+                    </p>
+                    <small>
+                        Учебный проект, 2026
+                    </small>
+                </div>
+                <nav aria-label="Карта сайта">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="course.html">
+                                Курс UX/UI
+                            </a>
+                        </li>
+                        <li>
+                            <a href="lesson.html">
+                                Урок
+                            </a>
+                        </li>
+                        <li>
+                            <a href="practice.html">
+                                Практика
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div>
+                    <p>
+                        <strong>
+                            Сообщество и поддержка
+                        </strong>
+                    </p>
+                    <p class="footer-note">
+                        Раздел в разработке. Вопрос по уроку можно оставить на
+                        <a href="lesson.html#question">
+                            странице урока
+                        </a>
+                        .
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

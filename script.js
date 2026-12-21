@@ -133,3 +133,28 @@ function localDraft(formId, fields, key, statusId, message) {
 localDraft('#question-form', ['topic', 'question'], 'question', '#question-status', 'Черновик сохранён в этом браузере. Вопрос не отправлен на сервер.');
 localDraft('#case-form', ['solution'], 'case', '#case-status', 'Решение сохранено локально. Сверь его с критериями самопроверки.');
 localDraft('#notes-form', ['notes'], 'notes', '#notes-status', 'Заметка сохранена на этом устройстве.');
+
+// Поиск в справке и локальный черновик обращения.
+const helpSearch = $('#help-search');
+if (helpSearch) {
+    helpSearch.addEventListener('input', () => {
+        const query = helpSearch.value.trim().toLowerCase();
+        const entries = document.querySelectorAll('#faq details');
+        entries.forEach(entry => {
+            entry.hidden = !entry.textContent.toLowerCase().includes(query);
+        });
+        $('#empty-help').hidden = Boolean($('#faq details:not([hidden])'));
+    });
+    localDraft('#support-form', ['topic', 'email', 'subject', 'message'], 'support',
+        '#support-status', 'Черновик сохранён в этом браузере. Отправки на сервер нет.');
+    const form = $('#support-form');
+    document.querySelectorAll('[data-report]').forEach(link => {
+        link.addEventListener('click', () => {
+            form.elements.topic.value = 'Жалоба';
+            form.elements.subject.value = 'Урок 3 · ' + link.dataset.report;
+            $('#support-status').textContent = 'Укажи причину жалобы в описании.';
+            form.elements.message.focus({preventScroll: true});
+        });
+    });
+    form.addEventListener('input', () => { $('#support-status').textContent = ''; });
+}

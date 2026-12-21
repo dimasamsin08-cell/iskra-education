@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Обсуждения уроков ИСКРЫ, ответы на вопросы и помощь с обучением." name="description">
+        <meta content="помощь, сообщество, FAQ, ИСКРА, онлайн-обучение, микрообучение" name="keywords">
+        <meta content="#24245b" name="theme-color">
+        <title>
+            Сообщество и поддержка | ИСКРА
+        </title>
+        <link href="Images/favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js">
+        </script>
+    </head>
+    <body>
+        <!-- Шапка сайта и основная навигация -->
+        <a class="skip-link" href="#main">
+            Перейти к содержанию
+        </a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img alt="" height="36" src="Images/favicon.svg" width="36">
+                    ИСКРА
+                </a>
+                <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
+                    Меню
+                </button>
+                <nav aria-label="Главная навигация" id="main-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                        <li>
+                            <a aria-current="page" href="community.html">Сообщество</a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button primary header-action" href="course.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </header>
+        <!-- Основное содержание страницы -->
+        <main class="container main-content" id="main">
+            <section class="page-intro">
+                <p class="eyebrow">Помощь в обучении</p>
+                <h1>Сообщество и поддержка</h1>
+                <p class="lead">Разбери пример с урока, найди ответ в справке или <a href="#support">подготовь обращение</a>.</p>
+            </section>
+            <div class="content-layout">
+                <div class="stack">
+                    <!-- Примеры обсуждений по материалам курса -->
+                    <section class="card">
+                        <p class="eyebrow">Основы UX/UI · Урок 3</p>
+                        <h2>Обсуждения урока</h2>
+                        <article>
+                            <h3>Как выделить главное действие?</h3>
+                            <p><strong>Лена</strong> · В форме две одинаково яркие кнопки «Сохранить» и «Отмена». Как помочь пользователю выбрать?</p>
+                            <p><strong>Наставник</strong> · Оставь заливку у кнопки «Сохранить». Для «Отмены» попробуй контур. Покажи экран однокурснику и спроси, куда он нажмёт, чтобы сохранить работу.</p>
+                            <a href="#support" data-report="Кнопки формы">Пожаловаться на сообщение</a>
+                        </article>
+                        <article>
+                            <h3>Достаточно ли красной рамки для ошибки?</h3>
+                            <p><strong>Антон</strong> · На телефоне я пропустил подсветку поля. Что добавить?</p>
+                            <p><strong>Наставник</strong> · Под полем напиши, как исправить ввод. Например, «Укажи адрес с символом @». Так подсказка будет понятна и без цвета.</p>
+                            <a href="#support" data-report="Подсветка ошибки">Пожаловаться на сообщение</a>
+                        </article>
+                        <p><a class="button primary" href="lesson.html#question">Задать вопрос по уроку</a></p>
+                    </section>
+                    <section class="card" id="faq">
+                        <h2>Частые вопросы</h2>
+                        <label for="help-search">Поиск по вопросам и ответам</label>
+                        <input id="help-search" type="search" placeholder="Например, прогресс">
+                        <p role="status" id="empty-help" hidden>Совпадений нет. Попробуй другое слово или <a href="#support">опиши проблему</a>.</p>
+                        <details>
+                            <summary>Как продолжить курс?</summary>
+                            <p>Открой <a href="profile.html">«Мои курсы»</a> и выбери урок. Начать заново можно со <a href="course.html">страницы курса</a>.</p>
+                        </details>
+                        <details>
+                            <summary>Почему пропал прогресс?</summary>
+                            <p>Результаты хранятся в браузере. Открой сайт на том же устройстве и по тому же адресу. После очистки данных сайта восстановить прогресс нельзя.</p>
+                        </details>
+                        <details>
+                            <summary>Можно ли повторить тест?</summary>
+                            <p>Да. Вернись в <a href="practice.html">практику</a>, выбери ответы и проверь их ещё раз.</p>
+                        </details>
+                    </section>
+                    <!-- Статический прототип без передачи данных -->
+                    <section class="card" id="support">
+                        <h2>Обращение в поддержку</h2>
+                        <p>Это учебная форма. Черновик останется в этом браузере. Сообщения и жалобы не отправляются модератору. Используй вымышленный адрес.</p>
+                        <form class="stack" id="support-form">
+                            <label>Тема
+                                <select name="topic">
+                                    <option>Вопрос по курсу</option>
+                                    <option>Техническая проблема</option>
+                                    <option>Отзыв или предложение</option>
+                                    <option>Жалоба</option>
+                                </select>
+                            </label>
+                            <label>Электронная почта для ответа
+                                <input name="email" type="email" placeholder="student@example.org" required>
+                            </label>
+                            <label>Заголовок
+                                <input name="subject" maxlength="110" required>
+                            </label>
+                            <label>Описание
+                                <textarea name="message" rows="5" maxlength="2000" required></textarea>
+                            </label>
+                            <button class="button primary" type="submit">Сохранить черновик</button>
+                            <p id="support-status" role="status"></p>
+                        </form>
+                    </section>
+                </div>
+                <aside class="card">
+                    <h2>Правила общения</h2>
+                    <ul>
+                        <li>Укажи урок и опиши, что уже попробовал.</li>
+                        <li>Обсуждай решение, уважай автора.</li>
+                        <li>Не публикуй личные данные и рекламу.</li>
+                    </ul>
+                    <a href="#faq">Частые вопросы</a>
+                </aside>
+            </div>
+        </main>
+        <!-- Подвал сайта и карта доступных страниц -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="logo footer-logo" href="index.html">
+                        <img alt="" height="36" src="Images/favicon.svg" width="36">
+                        ИСКРА
+                    </a>
+                    <p>
+                        Учись ярко. Действуй смело.
+                    </p>
+                    <small>
+                        Учебный проект, 2026
+                    </small>
+                </div>
+                <nav aria-label="Карта сайта">
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+                        <li>
+                            <a href="course.html">
+                                Курс UX/UI
+                            </a>
+                        </li>
+                        <li>
+                            <a href="lesson.html">
+                                Урок
+                            </a>
+                        </li>
+                        <li>
+                            <a href="practice.html">
+                                Практика
+                            </a>
+                        </li>
+                        <li>
+                            <a href="profile.html">
+                                Мои курсы
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div>
+                    <p>
+                        <strong>
+                            Сообщество и поддержка
+                        </strong>
+                    </p>
+                    <p class="footer-note">
+                        <a href="community.html">Обсуждения и частые вопросы</a><br>
+                        <a href="community.html#support">Обратиться в поддержку</a>
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

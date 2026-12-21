@@ -189,3 +189,14 @@ thead th { background: var(--cream); color: var(--indigo); }
     .footer-inner { gap: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+/* Сообщество */
+article:has([data-report]) { border-top: 1px solid var(--line); padding-block: 18px; }
+[data-report] { font-size: .9rem; }
+#support, #faq { scroll-margin-top: 100px; }
+#support label { display: grid; gap: 6px; }
+#help-search { margin: 8px 0 16px; }
+@media (min-width: 601px) and (max-width: 880px) {
+    .header-inner .header-action { display: none; }
+    .header-inner nav ul { gap: 10px; }
+}

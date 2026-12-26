@@ -200,3 +200,20 @@ article:has([data-report]) { border-top: 1px solid var(--line); padding-block: 1
     .header-inner .header-action { display: none; }
     .header-inner nav ul { gap: 10px; }
 }
+
+/* Лабораторная работа: примеры базовых селекторов CSS. */
+/* Селектор тега */
+footer { margin-top: auto; }
+/* Селектор класса */
+.course-card { transition: box-shadow .2s ease; }
+.course-card:hover { box-shadow: 0 12px 30px rgba(36, 36, 91, .12); }
+/* Селектор идентификатора */
+#hero-title { max-width: 20ch; }
+/* Селектор атрибута */
+input[required], textarea[required] { border-left: 3px solid var(--indigo); }
+/* Селектор потомков */
+.site-footer nav a:hover { color: var(--sun); }
+/* Уважение пользовательских настроек анимации */
+@media (prefers-reduced-motion: reduce) {
+    .course-card { transition: none; }
+}

@@ -217,3 +217,69 @@ input[required], textarea[required] { border-left: 3px solid var(--indigo); }
 @media (prefers-reduced-motion: reduce) {
     .course-card { transition: none; }
 }
+
+/* Задание 7. Адаптивность по макетам Figma: 1440 / 834 / 390 px.
+   Защита от переполнения без скрытия горизонтальной прокрутки страницы. */
+.main-content, .hero-copy, .hero-art, .sidebar, .footer-inner > *,
+.header-inner > *, .profile-course > *, .content-layout > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+figure, fieldset, input, select, textarea, table { max-width: 100%; }
+button, .button, .chip { max-width: 100%; white-space: normal; }
+.table-scroll { max-width: 100%; }
+th, td { overflow-wrap: anywhere; }
+
+/* Планшеты: макет 834 px. */
+@media (min-width: 601px) and (max-width: 1100px) {
+    .hero h1, .page-intro h1, .lesson-content h1 {
+        font-size: clamp(1.75rem, 4vw, 2.4rem);
+        text-align: center;
+        width: 100%;
+    }
+    #hero-title { max-width: 100%; }
+    .hero-copy { align-items: stretch; }
+    .hero-copy p, .page-intro p, .lesson-content p { width: 100%; max-width: none; }
+    .hero-copy .button { width: 100%; }
+    .hero-art img, .figure img { width: 90%; margin-inline: auto; }
+    .hero-art figcaption { text-align: center; }
+    .steps { grid-template-columns: minmax(0, 1fr); }
+    .header-inner { flex-wrap: wrap; }
+}
+
+/* Смартфоны: макет 390 px, включая узкие экраны 320 px. */
+@media (max-width: 600px) {
+    h1, .lesson-content h1 { font-size: clamp(1.65rem, 6.5vw, 2rem); text-align: center; }
+    #hero-title { max-width: 100%; width: 100%; }
+    .hero-copy, .page-intro { text-align: center; }
+    .hero-copy { align-items: stretch; }
+    main p { width: 100%; max-width: none; }
+    main a.button, .section-heading > a, .sidebar > a { display: flex; width: 100%; }
+    .hero-art img, .figure img { width: 92%; max-width: 420px; margin-inline: auto; }
+    .hero-art figcaption, .figure figcaption { text-align: center; }
+    .chips, .lesson-sidebar .lesson-list { flex-direction: column; align-items: stretch; }
+    .chips li, .chips a { width: 100%; }
+    .chips a { justify-content: center; min-height: 44px; }
+    .site-footer nav ul, .stats { grid-template-columns: minmax(0, 1fr); }
+    .header-inner nav a { min-height: 44px; }
+    .lesson-top .meta { flex: 1 1 100%; }
+    .timer { margin-left: 0; }
+    .menu-toggle { min-width: 44px; }
+    .course-card .button { width: 100%; }
+    .choice { overflow-wrap: anywhere; }
+    th, td { padding: 6px; font-size: .82rem; }
+}
+
+/* Доступность: клавиатурный фокус, режим повышенной контрастности,
+   отсутствие лишней анимации по системной настройке. */
+.site-footer :focus-visible, .lesson-sidebar :focus-visible, .callout :focus-visible {
+    outline-color: var(--sun);
+}
+@media (prefers-contrast: more) {
+    .card, .button, .choice, input, select, textarea { border-color: currentColor; }
+    a { text-decoration: underline; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
+    .button:hover { transform: none; }
+}
